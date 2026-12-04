@@ -1,6 +1,6 @@
 cask "modelsusage" do
-  version "0.2.2"
-  sha256 "fa03e84bb994fa1173bbaeeabd783121a687572180655e4e226aaa030adbd231"
+  version "0.3.0"
+  sha256 "9c7e681fa0a146f1044474131514ea75ef3f899a6012f1c589107dd31e12dad5"
 
   url "https://github.com/catokolas/ModelsUsage/releases/download/v#{version}/ModelsUsage-#{version}.zip"
   name "Models Usage"
