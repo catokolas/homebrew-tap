@@ -1,6 +1,6 @@
 cask "macspoonstweaks" do
-  version "0.3.7"
-  sha256 "35fefed804f7c0620bc4977e906bfc11d50ca91e14aeef8d025582c27c5f4e4a"
+  version "0.3.8"
+  sha256 "03cdcd6858cb2171132bf723f486f0d90b1b56ec3714130bf88d4850debe52c0"
 
   url "https://github.com/catokolas/MacSpoonsTweaks/releases/download/v#{version}/MacSpoonsTweaks-#{version}.zip"
   name "Mac Spoons Tweaks"
